@@ -1,0 +1,13 @@
+name: ztf-flares
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - astropy
+  - requests
+  - ruptures
+  - scipy
+  - pip
